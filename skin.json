@@ -1,0 +1,17 @@
+{
+  "description": "Palette assortie aux illustrations de chaque jeu",
+  "name": "Minuit",
+  "author": "Codex",
+  "Patches": [
+    {
+      "MatchRegexString": "^Steam$",
+      "TargetCss": "Minuit.css",
+      "TargetJs": "palette.js"
+    },
+    {
+      "MatchRegexString": ".*",
+      "TargetCss": "Contacts.css"
+    }
+  ],
+  "version": "1.2.0"
+}
