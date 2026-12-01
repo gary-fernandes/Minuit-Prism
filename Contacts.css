@@ -40,9 +40,22 @@
     border-radius: 12px;
     box-shadow: inset 0 0 0 1px var(--menu-edge), 0 6px 16px #080f1855 !important;
   }
-  html._14wqdluDeDnnEcg3OSLEmd body { background: transparent !important; }
+  /* Steam paints a separate window canvas and, for supernav menus, an
+     additional grey wrapper. Only the rounded menu surface should paint. */
+  html._14wqdluDeDnnEcg3OSLEmd,
+  html._14wqdluDeDnnEcg3OSLEmd body,
+  body.ContextMenuPopupBody,
+  .Eq8Px4ixn5sAFSR6_9wWQ:not(.PP7LM0Ow1K5qkR8WElLpt) {
+    background: transparent !important;
+  }
+  html._14wqdluDeDnnEcg3OSLEmd .PP7LM0Ow1K5qkR8WElLpt {
+    box-shadow: inset 0 0 0 1px var(--menu-edge) !important;
+    vertical-align: top;
+  }
   .PP7LM0Ow1K5qkR8WElLpt ._2EstNjFIIZm_WUSKm5Wt7n {
     background: transparent !important;
+    border-radius: 12px;
+    overflow: clip;
     padding: 5px;
   }
   .PP7LM0Ow1K5qkR8WElLpt ._1n7Wloe5jZ6fSuvV18NNWI {
