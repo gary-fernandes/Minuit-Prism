@@ -1,6 +1,16 @@
 # Minuit Prism
 
+**Français** · [English](README.en.md)
+
 Minuit Prism est un thème sombre pour Steam. Quand vous ouvrez la fiche d’un jeu, le bouton **Jouer**, les cartes d’activité et leurs bordures reprennent une teinte de sa bannière. La liste de jeux, la navigation et la fenêtre **Contacts et chat** partagent le même style.
+
+## Installation avec le .exe sous Windows
+
+1. Vérifiez que **Steam → Millennium** apparaît dans le client. Si vous découvrez Millennium, suivez l’étape **Installer Steam et Millennium** ci-dessous.
+2. Téléchargez et ouvrez l’installateur du thème. Il présélectionne le dossier Steam quand il le détecte. Choisissez le dossier contenant `steam.exe`, puis confirmez la destination. [Télécharger Minuit-Prism-Setup.exe](https://github.com/gary-fernandes/Minuit-Prism/raw/refs/heads/main/installer/Minuit-Prism-Setup.exe)
+3. Quittez Steam via **Steam → Quitter**, rouvrez-le et activez **Minuit** dans **Steam → Millennium → Thèmes**.
+
+L’exécutable est distribué sans signature numérique. Son code source et le script de compilation PowerShell sont disponibles dans le [dossier installer](installer/).
 
 ## Installation manuelle sur Windows
 
@@ -15,7 +25,7 @@ Il vous faut le client Steam pour Windows et Millennium, qui charge le thème da
 ### 2. Copier le thème
 
 1. Téléchargez le thème, puis faites un clic droit sur le ZIP et choisissez **Extraire tout**. [Télécharger Minuit Prism (.zip)](https://github.com/gary-fernandes/Minuit-Prism/archive/refs/heads/main.zip)
-2. Dans les fichiers extraits, ouvrez le dossier qui contient directement `skin.json`. Copiez ce dossier et renommez la copie **Minuit**.
+2. Dans les fichiers extraits, ouvrez le dossier qui contient directement `skin.json`. Créez un dossier **Minuit** et copiez-y les quatre fichiers indiqués dans le schéma ci-dessous.
 3. Ouvrez le dossier de Steam qui contient `steam.exe`. Par défaut, il se trouve dans `C:\Program Files (x86)\Steam`. Ouvrez ensuite `millennium\themes` et placez-y le dossier **Minuit**. [Emplacements officiels de Millennium](https://docs.steambrew.app/users/getting-started/structure)
 
 Avant de relancer Steam, vérifiez que les quatre fichiers du thème se trouvent à ce niveau. Le README peut rester à côté.
