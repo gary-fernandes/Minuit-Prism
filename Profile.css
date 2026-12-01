@@ -1,9 +1,9 @@
 /* Community profile overview, including profiles with animated backgrounds. */
 @media (forced-colors: none) and (prefers-contrast: no-preference) {
   body.profile_page {
-    --prism-edge: rgba(144, 209, 211, .22);
-    --prism-accent: #9de3de;
-    --prism-surface: #12222b;
+    --prism-edge: rgba(144, 193, 221, .22);
+    --prism-accent: #9cd5f5;
+    --prism-surface: #15232e;
   }
 
   .profile_page .profile_header_bg,
@@ -12,7 +12,7 @@
   }
 
   .profile_page .profile_header {
-    background: linear-gradient(115deg, rgba(20, 53, 60, .96), rgba(13, 23, 36, .94) 75%);
+    background: linear-gradient(115deg, rgba(24, 43, 61, .96), rgba(13, 23, 36, .94) 75%);
     border-radius: 0 0 18px 18px;
     box-shadow: inset 0 -1px var(--prism-edge);
   }
@@ -35,13 +35,13 @@
   }
 
   .profile_page :is(.profile_customization, .profile_rightcol, .commentthread_area) {
-    background: linear-gradient(145deg, #162a32, #101c28 72%);
+    background: linear-gradient(145deg, #192b3a, #101c28 72%);
     border-radius: 14px;
     box-shadow: inset 0 0 0 1px var(--prism-edge);
   }
 
   .profile_page :is(.profile_customization_header, .commentthread_header) {
-    background: rgba(116, 188, 184, .09);
+    background: rgba(112, 173, 211, .09);
     color: #ecf8f6;
     border-radius: 14px 14px 0 0;
     box-shadow: inset 0 -1px var(--prism-edge);

@@ -233,3 +233,12 @@
   padding-block: 8px !important;
   padding-inline: 12px;
 }
+
+/* The desktop supernav orders its tab buttons Store, Library, Community,
+   Profile. Arrow controls are excluded from the tab count. */
+:root {
+  --minuit-hue: 202;
+}
+:root:has(._2D64jIEK7wpUR_NlObDW76 > :nth-child(2 of ._7AlhCx3XGzBeIrQaCneUD)._1gqEjB5QsKT_NftD1dEsdZ) {
+  --minuit-hue: var(--minuit-game-hue, 202);
+}

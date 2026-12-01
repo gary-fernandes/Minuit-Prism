@@ -40,7 +40,7 @@
       }
     }
     active = url;
-    root.style.setProperty('--minuit-hue', String(cache.get(url)));
+    root.style.setProperty('--minuit-game-hue', String(cache.get(url)));
   }
   const onLoad = event => apply(event.target);
   window.__minuitPaletteCleanup?.();
@@ -48,6 +48,6 @@
   apply(document.querySelector(selector));
   window.__minuitPaletteCleanup = () => {
     document.removeEventListener('load', onLoad, true);
-    root.style.removeProperty('--minuit-hue');
+    root.style.removeProperty('--minuit-game-hue');
   };
 })();
