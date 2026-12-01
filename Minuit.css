@@ -242,3 +242,16 @@
 :root:has(._2D64jIEK7wpUR_NlObDW76 > :nth-child(2 of ._7AlhCx3XGzBeIrQaCneUD)._1gqEjB5QsKT_NftD1dEsdZ) {
   --minuit-hue: var(--minuit-game-hue, 202);
 }
+
+/* Keep the clickable desktop tabs above the embedded browser's address row. */
+._3Z7VQ1IMk4E3HsHvrkLNgo {
+  position: relative;
+  z-index: 1;
+}
+._2D64jIEK7wpUR_NlObDW76 ._7AlhCx3XGzBeIrQaCneUD {
+  -webkit-app-region: no-drag;
+}
+._1Ky59qmywxOUtNcI1cgmkX .bSKGlAJG2UVWTsntEJY2v {
+  font-size: 0;
+  gap: 0;
+}

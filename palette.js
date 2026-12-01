@@ -43,10 +43,28 @@
     root.style.setProperty('--minuit-game-hue', String(cache.get(url)));
   }
   const onLoad = event => apply(event.target);
+  // Steam mounts the web address row while switching tabs. Only a pointer
+  // gesture that began on that row should invoke its native copy handler.
+  const addressSelector = '.UkR3sY319PuaUNuUWks2K ._2m_orETo6AghzAnc0sISCt';
+  let pressedAddress = null;
+  const onPointerDown = event => {
+    pressedAddress = event.target.closest?.(addressSelector) ?? null;
+  };
+  const onClick = event => {
+    const address = event.target.closest?.(addressSelector);
+    if (address && event.detail > 0 && address !== pressedAddress) {
+      event.stopImmediatePropagation();
+    }
+    pressedAddress = null;
+  };
   window.__minuitPaletteCleanup?.();
+  window.addEventListener('pointerdown', onPointerDown, true);
+  window.addEventListener('click', onClick, true);
   document.addEventListener('load', onLoad, true);
   apply(document.querySelector(selector));
   window.__minuitPaletteCleanup = () => {
+    window.removeEventListener('pointerdown', onPointerDown, true);
+    window.removeEventListener('click', onClick, true);
     document.removeEventListener('load', onLoad, true);
     root.style.removeProperty('--minuit-game-hue');
   };
