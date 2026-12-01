@@ -222,8 +222,14 @@
   display: block;
 }
 
-/* Even outer insets around the action row on desktop game pages. */
-._3fLo166MlaNqP8r8tTyRz ._3Y87YQY56ZCOqhgcZFaDc5 {
-  padding-block: 10px;
+/* The desktop client mounts separate in-page and sticky play bars. Give
+   the inner row sole ownership of the vertical space in both states. */
+._3Yf8b2v5oOD8Wqsxu04ar > ._3fLo166MlaNqP8r8tTyRz._3DeO92O5aVkcdwEBCJDjWm {
+  height: auto;
+  margin-block: 0;
+  padding-block: 0;
+}
+._3Yf8b2v5oOD8Wqsxu04ar ._3fLo166MlaNqP8r8tTyRz > ._3Y87YQY56ZCOqhgcZFaDc5 {
+  padding-block: 8px !important;
   padding-inline: 12px;
 }
