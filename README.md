@@ -25,10 +25,10 @@ Il vous faut le client Steam pour Windows et Millennium, qui charge le thème da
 ### 2. Copier le thème
 
 1. Téléchargez le thème, puis faites un clic droit sur le ZIP et choisissez **Extraire tout**. [Télécharger Minuit Prism (.zip)](https://github.com/gary-fernandes/Minuit-Prism/archive/refs/heads/main.zip)
-2. Dans les fichiers extraits, ouvrez le dossier qui contient directement `skin.json`. Créez un dossier **Minuit** et copiez-y les quatre fichiers indiqués dans le schéma ci-dessous.
+2. Dans les fichiers extraits, ouvrez le dossier qui contient directement `skin.json`. Créez un dossier **Minuit** et copiez-y les cinq fichiers indiqués dans le schéma ci-dessous.
 3. Ouvrez le dossier de Steam qui contient `steam.exe`. Par défaut, il se trouve dans `C:\Program Files (x86)\Steam`. Ouvrez ensuite `millennium\themes` et placez-y le dossier **Minuit**. [Emplacements officiels de Millennium](https://docs.steambrew.app/users/getting-started/structure)
 
-Avant de relancer Steam, vérifiez que les quatre fichiers du thème se trouvent à ce niveau. Le README peut rester à côté.
+Avant de relancer Steam, vérifiez que les cinq fichiers du thème se trouvent à ce niveau. Le README peut rester à côté.
 
 ```text
 Steam/
@@ -37,6 +37,7 @@ Steam/
         └── Minuit/
             ├── skin.json
             ├── Minuit.css
+            ├── Profile.css
             ├── Contacts.css
             └── palette.js
 ```
@@ -57,6 +58,6 @@ Steam/
 
 ## Mettre à jour ou retirer Minuit Prism
 
-**Mise à jour.** Quittez Steam, téléchargez et extrayez le dernier ZIP, puis copiez les quatre fichiers du thème dans le dossier `Minuit` existant en acceptant leur remplacement. Rouvrez Steam.
+**Mise à jour.** Quittez Steam, téléchargez et extrayez le dernier ZIP, puis copiez les cinq fichiers du thème dans le dossier `Minuit` existant en acceptant leur remplacement. Rouvrez Steam.
 
 **Désinstallation.** Dans **Steam → Millennium → Thèmes**, désactivez **Minuit** pour retrouver l’apparence par défaut. Pour retirer aussi ses fichiers, quittez Steam puis supprimez uniquement le dossier `millennium\themes\Minuit`.

@@ -8,7 +8,7 @@ using Microsoft.Win32;
 
 internal static class Setup
 {
-    static readonly string[] Files = { "skin.json", "Minuit.css", "Contacts.css", "palette.js" };
+    static readonly string[] Files = { "skin.json", "Minuit.css", "Contacts.css", "Profile.css", "palette.js" };
     static string T(string en, string fr)
     {
         return CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "fr" ? fr : en;
